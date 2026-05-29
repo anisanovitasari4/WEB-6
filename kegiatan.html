@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kegiatan Desa Banaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="Gambar/logo-desa.png" alt="Logo Desa" class="logo-img">
+                <span class="logo-text">Desa Banaran</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="profil.html">Profil</a>
+                <a href="kegiatan.html">Kegiatan</a>
+                <a href="unduhan.html">Unduhan</a>
+                <a href="lokasi.html">Lokasi</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <h1>Kegiatan Desa</h1>
+            <p class="sub-title">Dokumentasi kegiatan dan program kerja Pemerintah Desa Banaran.</p>
+            <hr>
+
+            <div class="kegiatan-grid">
+                
+                <div class="kegiatan-card" onclick="openModal('kg1')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan1.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Pertemuan TP PKK</h3>
+                        <p>Pertemuan TP PKK adalah wadah komunikasi rutin bagi pengurus dan anggota PKK</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+
+                <div class="kegiatan-card" onclick="openModal('kg2')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan2.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Rakor TP PKK Desa</h3>
+                        <p>Rakor adalah tingkatan pertemuan yang lebih formal dan strategis dibandingkan pertemuan rutin biasa.</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+                <div class="kegiatan-card" onclick="openModal('kg2')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan3.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Pagelaran Wayang Kulit</h3>
+                        <p>Pagelaran wayang kulit Desa Banaran merupakan kegiatan budaya yang
+                           diadakan untuk melestarikan kesenian tradisional Jawa sekaligus
+                           menjadi hiburan bagi masyarakat. Acara ini biasanya diselenggarakan
+                           pada perayaan tertentu dan menjadi bentuk kebersamaan warga Desa Banaran.</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+
+
+                <div class="kegiatan-card" onclick="openModal('kg3')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan4.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Posyandu Balita Serentak</h3>
+                        <p>Ini adalah kegiatan pemantauan kesehatan bayi dan anak di bawah lima tahun yang dilakukan secara bersamaan dalam satu waktu tertentu.</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).style.display = "flex";
+        }
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+        window.onclick = function(event) {
+            if (event.target.className === 'modal') {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+    <script>
+function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("show");
+}
+</script>
+</body>
+</html>

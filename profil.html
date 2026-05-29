@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Desa Banaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="nav-container">
+
+        <!-- LOGO -->
+        <div class="logo-area">
+            <img src="Gambar/logo-desa.png" class="logo-img">
+
+            <div class="logo-text">
+                Desa Banaran
+            </div>
+        </div>
+
+
+        <!-- TOMBOL HAMBURGER -->
+        <div class="hamburger" onclick="toggleMenu()">
+            ☰
+        </div>
+
+
+        <!-- MENU -->
+        <div class="nav-menu" id="navMenu">
+
+            <a href="index.html">Home</a>
+
+            <a href="profil.html">Profil</a>
+
+            <a href="kegiatan.html">Kegiatan</a>
+
+            <a href="unduhan.html">Unduhan</a>
+
+            <a href="lokasi.html">Lokasi</a>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+    <main class="main-content">
+        <div class="container">
+            <h1>Profil Desa Banaran</h1>
+            <hr>
+
+            <section class="section-card sambutan-section">
+                <div class="teks-sambutan">
+                    <h2>Sambutan Kepala Desa</h2>
+                    <p><i>"Assalamu’alaikum Warahmatullahi Wabarakatuh
+
+Selamat datang di website resmi Desa Banaran, Kecamatan Delanggu, Kabupaten Klaten. Website ini kami hadirkan sebagai media informasi dan pelayanan bagi masyarakat agar lebih mudah mengakses informasi desa, kegiatan, dan potensi yang dimiliki Desa Banaran.
+
+Semoga website ini dapat bermanfaat dan menjadi sarana komunikasi yang baik antara pemerintah desa dan masyarakat.
+
+Wassalamu’alaikum Warahmatullahi Wabarakatuh"</i></p>
+                    <br>
+                    <strong>- Catur Widodo -</strong>
+                </div>
+            </section>
+
+            <section class="section-card">
+                <h2>Sejarah Desa</h2>
+                <p>Desa Banaran merupakan salah satu desa yang berada di Kecamatan Delanggu, Kabupaten Klaten. Desa ini dikenal sebagai wilayah agraris yang sejak dahulu berkembang dari sektor pertanian, terutama persawahan padi. Kawasan Delanggu sendiri terkenal sebagai daerah penghasil beras Rojolele yang memiliki kualitas unggul karena tanahnya subur dan sistem irigasinya baik.</p>
+            </section>
+
+            <section class="section-card">
+                <h2>Visi & Misi</h2>
+                <div class="visi-box">
+                    <h3>Visi</h3>
+                    <p>"Mewujudkan Desa Banaran yang Sejahtera, Mandiri, dan Berbudaya."</p>
+                </div>
+                <div class="misi-box">
+                    <h3>Misi</h3>
+                    <ul>
+                        <li>Meningkatkan kualitas pelayanan administrasi desa.</li>
+                        <li>Mengembangkan potensi ekonomi lokal berbasis UMKM.</li>
+                        <li>Pemerataan pembangunan infrastruktur di setiap dusun.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section-card">
+    <h2>Statistik Penduduk</h2>
+    <div class="stats-grid">
+        <div class="stats-item laki">
+            <div class="stats-icon">👨</div>
+            <h3>Laki-Laki</h3>
+            <p>± 1.842 <span>Jiwa</span></p>
+        </div>
+        <div class="stats-item perempuan">
+            <div class="stats-icon">👩</div>
+            <h3>Perempuan</h3>
+            <p>± 1.912 <span>Jiwa</span></p>
+        </div>
+        <div class="stats-item total">
+            <div class="stats-icon">🏘️</div>
+            <h3>Total Penduduk</h3>
+            <p>3.754 <span>Jiwa</span></p>
+        </div>
+    </div>
+</section>
+
+<section class="section-card">
+    <h2>Wilayah Dusun</h2>
+    
+    
+    <div class="dusun-grid">
+        <div class="dusun-box" onclick="openModal('m1')"><h3>Sekaran</h3><p>RT 01 / RW 01</p></div>
+        <div class="dusun-box" onclick="openModal('m2')"><h3>Kaliwingko</h3><p>RT 02 / RW 01</p></div>
+        <div class="dusun-box" onclick="openModal('m3')"><h3>Bulan</h3><p>RT 03 / RW 02</p></div>
+        <div class="dusun-box" onclick="openModal('m4')"><h3>Sidodadi</h3><p>RT 04 / RW 02</p></div>
+        <div class="dusun-box" onclick="openModal('m5')"><h3>Banaran</h3><p>RT 05 / RW 03</p></div>
+        <div class="dusun-box" onclick="openModal('m6')"><h3>Klitak Barat</h3><p>RT 06 / RW 03</p></div>
+        <div class="dusun-box" onclick="openModal('m7')"><h3>Pucangan Barat</h3><p>RT 07 / RW 04</p></div>
+        <div class="dusun-box" onclick="openModal('m8')"><h3>Pucangan Timur</h3><p>RT 08 / RW 04</p></div>
+        <div class="dusun-box" onclick="openModal('m9')"><h3>Klitak Utara</h3><p>RT 09 / RW 05</p></div>
+        <div class="dusun-box" onclick="openModal('m10')"><h3>Karangjati</h3><p>RT 10 / RW 05</p></div>
+        <div class="dusun-box" onclick="openModal('m11')"><h3>Klitak Selatan</h3><p>RT 11 / RW 06</p></div>
+        <div class="dusun-box" onclick="openModal('m12')"><h3>Mojosari</h3><p>RT 12 / RW 06</p></div>
+    </div>
+</section>
+
+
+<script>
+    function openModal(id) {
+        document.getElementById(id).style.display = "flex";
+    }
+    function closeModal(id) {
+        document.getElementById(id).style.display = "none";
+    }
+    // Tutup saat klik di luar kotak putih
+    window.onclick = function(event) {
+        if (event.target.className === 'modal') {
+            event.target.style.display = "none";
+        }
+    }
+</script>

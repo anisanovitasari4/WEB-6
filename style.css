@@ -1,0 +1,899 @@
+/* ===================================================== */
+/* RESET DASAR WEBSITE */
+/* Bagian untuk menghapus style bawaan browser */
+/* ===================================================== */
+
+* {
+    margin: 0; /* Menghapus jarak luar bawaan */
+    padding: 0; /* Menghapus jarak dalam bawaan */
+    box-sizing: border-box; /* Agar ukuran elemen lebih rapi */
+    font-family: 'Segoe UI', Arial, sans-serif; /* Font utama website */
+}
+
+html {
+    scroll-behavior: smooth; /* Scroll menjadi halus */
+}
+
+
+/* ===================================================== */
+/* BAGIAN NAVBAR / MENU ATAS */
+/* ===================================================== */
+
+.navbar {
+    position: fixed; /* Navbar tetap di atas saat discroll */
+    top: 0;
+    left: 0;
+    width: 100%; /* Lebar penuh */
+    background-color: rgba(252, 252, 252, 0.95); /* Putih transparan */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Bayangan navbar */
+    z-index: 1000; /* Agar berada paling depan */
+}
+
+.nav-container {
+    display: flex; /* Membuat isi berjajar horizontal */
+    justify-content: space-between; /* Jarak kiri dan kanan */
+    align-items: center; /* Posisi tengah vertikal */
+    max-width: 1200px; /* Lebar maksimal */
+    margin: 0 auto; /* Tengah otomatis */
+    padding: 15px 20px; /* Jarak dalam */
+}
+
+
+/* ===================================================== */
+/* BAGIAN LOGO */
+/* ===================================================== */
+
+.logo-area {
+    display: flex; /* Logo dan tulisan sejajar */
+    align-items: center;
+    gap: 12px; /* Jarak antar elemen */
+}
+
+.logo-img {
+    height: 45px; /* Tinggi logo */
+    width: auto; /* Lebar otomatis */
+}
+
+.logo-text {
+    font-size: 1.3rem; /* Ukuran tulisan */
+    font-weight: bold; /* Huruf tebal */
+    color: #2c3e50; /* Warna tulisan */
+    text-transform: uppercase; /* Huruf kapital */
+}
+
+
+/* ===================================================== */
+/* BAGIAN MENU NAVIGASI */
+/* ===================================================== */
+
+.nav-menu a {
+    text-decoration: none; /* Menghilangkan garis bawah */
+    color: #555; /* Warna tulisan */
+    margin-left: 20px; /* Jarak antar menu */
+    font-weight: 500;
+    transition: color 0.3s; /* Animasi hover */
+}
+
+.nav-menu a:hover {
+    color: #27ae60; /* Warna hijau saat disentuh mouse */
+}
+
+
+/* ===================================================== */
+/* BAGIAN HERO / BANNER UTAMA */
+/* ===================================================== */
+
+.hero {
+    height: 100vh; /* Tinggi full layar */
+    width: 100%;
+
+    /* Background gambar + overlay gelap */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('Gambar/bg-desa.jpg');
+
+    background-size: cover; /* Gambar memenuhi layar */
+    background-position: center; /* Posisi tengah */
+    background-attachment: fixed; /* Efek parallax */
+
+    display: flex;
+    align-items: center; /* Tengah vertikal */
+    justify-content: center; /* Tengah horizontal */
+
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+
+/* ===================================================== */
+/* ISI HERO */
+/* ===================================================== */
+
+.hero-content {
+    max-width: 800px;
+    margin-top: 60px; /* Agar tidak tertutup navbar */
+}
+
+.hero-content h1 {
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.hero-content h2 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #4cd137; /* Hijau terang */
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    color: #f5f6fa;
+}
+
+
+/* ===================================================== */
+/* BAGIAN TOMBOL JELAJAHI */
+/* ===================================================== */
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #27ae60;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px; /* Membulat */
+    font-weight: bold;
+
+    box-shadow: 0 4px 15px rgba(39, 174, 96, 0.4);
+
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #2ecc71;
+    transform: translateY(-3px); /* Tombol naik */
+    box-shadow: 0 6px 20px rgba(39, 174, 96, 0.6);
+}
+
+
+/* ===================================================== */
+/* BAGIAN RESPONSIVE HP */
+/* Tampilan untuk layar kecil */
+/* ===================================================== */
+
+@media (max-width: 768px) {
+
+    .nav-menu {
+        display: none; /* Menu disembunyikan di HP */
+    }
+
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-content h2 {
+        font-size: 2.3rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
+
+
+/* ===================================================== */
+/* HALAMAN KONTEN */
+/* Profil, berita, dll */
+/* ===================================================== */
+
+.main-content {
+    padding-top: 120px; /* Jarak dari navbar */
+    padding-bottom: 60px;
+    min-height: 100vh;
+    background-color: #fdfdfd;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.main-content h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.sub-title {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin-bottom: 30px;
+}
+
+
+/* ===================================================== */
+/* BAGIAN VISI MISI */
+/* ===================================================== */
+
+.visi-misi h2 {
+    color: #27ae60;
+    margin-bottom: 20px;
+}
+
+.visi-misi h3 {
+    margin: 20px 0 10px 0;
+    color: #2c3e50;
+}
+
+.visi-misi ul {
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+
+/* ===================================================== */
+/* MENU AKTIF */
+/* Menu halaman yang sedang dibuka */
+/* ===================================================== */
+
+.nav-menu a.active {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+
+/* ===================================================== */
+/* CARD / KOTAK KONTEN */
+/* ===================================================== */
+
+.section-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.section-card h2 {
+    color: #27ae60;
+    margin-bottom: 15px;
+
+    border-left: 5px solid #27ae60;
+    padding-left: 15px;
+}
+
+
+/* ===================================================== */
+/* VISI BOX */
+/* ===================================================== */
+
+.visi-box {
+    background: #e8f5e9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+
+/* ===================================================== */
+/* MISI BOX */
+/* ===================================================== */
+
+.misi-box ul {
+    margin-left: 20px;
+    line-height: 2;
+}
+
+
+/* ===================================================== */
+/* LIST DUSUN */
+/* ===================================================== */
+
+.dusun-list {
+    margin-top: 15px;
+    list-style: none; /* Menghilangkan titik list */
+}
+
+.dusun-list li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.dusun-list li:last-child {
+    border-bottom: none; /* Menghilangkan garis terakhir */
+}
+
+
+/* ===================================================== */
+/* BAGIAN STATISTIK */
+/* ===================================================== */
+
+.stats-grid {
+    display: grid;
+
+    /* Kolom otomatis */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.stats-item {
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.stats-item:hover {
+    transform: translateY(-10px); /* Naik saat hover */
+}
+
+
+/* Warna statistik laki-laki */
+.stats-item.laki {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+/* Warna statistik perempuan */
+.stats-item.perempuan {
+    background: linear-gradient(135deg, #e91e63, #c2185b);
+}
+
+/* Warna statistik total */
+.stats-item.total {
+    background: linear-gradient(135deg, #27ae60, #1e8449);
+}
+
+.stats-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stats-item h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    opacity: 0.9;
+}
+
+.stats-item p {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.stats-item span {
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+/* ===================================================== */
+/* GRID DUSUN 4 KOLOM */
+/* Bagian kotak-kotak dusun */
+/* ===================================================== */
+
+.dusun-grid {
+    display: grid;
+
+    /* Membuat 4 kolom sejajar */
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 15px; /* Jarak antar kotak */
+}
+
+/* Kotak dusun */
+.dusun-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer; /* Cursor tangan */
+    border: 2px solid #eee;
+
+    transition: all 0.3s ease;
+}
+
+/* Efek hover kotak dusun */
+.dusun-box:hover {
+    background: #27ae60;
+    color: white;
+    transform: scale(1.05); /* Membesar */
+    border-color: #219150;
+}
+
+/* Judul dusun */
+.dusun-box h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+
+/* ===================================================== */
+/* MODAL / POP UP */
+/* ===================================================== */
+
+.modal {
+    display: none; /* Modal disembunyikan */
+
+    position: fixed; /* Tetap di layar */
+    z-index: 9999;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.6); /* Background gelap */
+
+    justify-content: center;
+    align-items: center;
+}
+
+/* Isi modal */
+.modal-content {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    width: 90%;
+    max-width: 450px;
+
+    position: relative;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Tombol close X */
+.close {
+    position: absolute;
+
+    right: 15px;
+    top: 10px;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    color: #999;
+}
+
+/* Hover tombol close */
+.close:hover {
+    color: red;
+}
+
+
+/* ===================================================== */
+/* RESPONSIVE DUSUN */
+/* Tampilan HP */
+/* ===================================================== */
+
+@media (max-width: 768px) {
+
+    .dusun-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ===================================================== */
+/* HALAMAN KEGIATAN */
+/* ===================================================== */
+
+.kegiatan-grid {
+    display: grid;
+
+    /* Grid otomatis */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+/* Card kegiatan */
+.kegiatan-card {
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+/* Hover card kegiatan */
+.kegiatan-card:hover {
+    transform: translateY(-10px);
+}
+
+
+/* ===================================================== */
+/* WRAPPER GAMBAR KEGIATAN */
+/* ===================================================== */
+
+.kegiatan-img-wrapper {
+    width: 100%;
+    height: 200px;
+
+    overflow: hidden;
+}
+
+/* Gambar kegiatan */
+.kegiatan-img-wrapper img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s;
+}
+
+/* Efek zoom gambar */
+.kegiatan-card:hover .kegiatan-img-wrapper img {
+    transform: scale(1.1);
+}
+
+
+/* ===================================================== */
+/* INFO KEGIATAN */
+/* ===================================================== */
+
+.kegiatan-info {
+    padding: 20px;
+}
+
+/* Judul kegiatan */
+.kegiatan-info h3 {
+    color: #2c3e50;
+
+    margin-bottom: 10px;
+
+    font-size: 1.2rem;
+}
+
+/* Deskripsi kegiatan */
+.kegiatan-info p {
+    color: #7f8c8d;
+
+    font-size: 0.9rem;
+
+    margin-bottom: 15px;
+}
+
+/* Tombol detail */
+.btn-detail {
+    color: #27ae60;
+
+    font-weight: bold;
+
+    font-size: 0.9rem;
+
+    text-transform: uppercase;
+}
+
+
+/* ===================================================== */
+/* MODAL KHUSUS KEGIATAN */
+/* ===================================================== */
+
+.modal-content-kegiatan {
+    background-color: white;
+
+    border-radius: 20px;
+
+    width: 90%;
+    max-width: 600px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    animation: zoomIn 0.3s;
+}
+
+
+/* ===================================================== */
+/* ANIMASI ZOOM MODAL */
+/* ===================================================== */
+
+@keyframes zoomIn {
+
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* Gambar modal kegiatan */
+.modal-content-kegiatan img {
+    width: 100%;
+
+    max-height: 350px;
+
+    object-fit: cover;
+}
+
+
+/* ===================================================== */
+/* DESKRIPSI MODAL */
+/* ===================================================== */
+
+.modal-desc {
+    padding: 25px;
+}
+
+/* Judul modal */
+.modal-desc h2 {
+    color: #27ae60;
+
+    margin-bottom: 5px;
+}
+
+/* Tanggal */
+.modal-desc .date {
+    color: #bdc3c7;
+
+    font-size: 0.8rem;
+
+    margin-bottom: 15px;
+}
+
+/* Isi deskripsi */
+.modal-desc p {
+    line-height: 1.8;
+
+    color: #34495e;
+}
+
+
+/* ===================================================== */
+/* HALAMAN UNDUHAN */
+/* ===================================================== */
+
+.unduhan-grid {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 20px;
+
+    margin-top: 30px;
+}
+
+/* Card unduhan */
+.unduhan-card {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+
+    border: 1px solid #eee;
+}
+
+
+/* ===================================================== */
+/* ICON FILE DOWNLOAD */
+/* ===================================================== */
+
+.icon-box {
+    font-size: 40px;
+
+    background: #e8f5e9;
+
+    width: 80px;
+    height: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+}
+
+
+/* ===================================================== */
+/* INFO FILE DOWNLOAD */
+/* ===================================================== */
+
+.info-box h3 {
+    font-size: 1.1rem;
+
+    color: #2c3e50;
+
+    margin-bottom: 5px;
+}
+
+.info-box p {
+    font-size: 0.9rem;
+
+    color: #7f8c8d;
+
+    margin-bottom: 12px;
+}
+
+
+/* ===================================================== */
+/* TOMBOL DOWNLOAD */
+/* ===================================================== */
+
+.download-btn {
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    background: #27ae60;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-size: 0.85rem;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Hover tombol download */
+.download-btn:hover {
+    background: #2ecc71;
+}
+
+
+/* ===================================================== */
+/* GOOGLE MAP RESPONSIVE */
+/* ===================================================== */
+
+.map-responsive {
+
+    overflow: hidden;
+
+    padding-bottom: 56.25%;
+
+    position: relative;
+
+    height: 0;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Iframe maps */
+.map-responsive iframe {
+
+    left: 0;
+    top: 0;
+
+    height: 100%;
+    width: 100%;
+
+    position: absolute;
+}
+
+/* ========================================================================
+   CSS DASAR UNTUK HAMBURGER (WAJIB ADA)
+   Bagian ini mendefinisikan garis-garis hamburger agar muncul.
+   ======================================================================== */
+.menu-toggle {
+    display: none; /* Sembunyi di desktop */
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 2000;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* ========================================================================
+   KETERANGAN MEDIA QUERY RESPONSIF (KHUSUS LAYAR HP):
+   Mengatur tata letak menu navigasi agar rapi dan drop-down ke bawah di HP.
+   ======================================================================== */
+@media screen and (max-width: 768px) {
+    .navbar {
+        padding: 10px 15px;
+    }
+
+    /* Mengaktifkan tombol hamburger garis tiga */
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Mengubah wadah <nav> menjadi menu melayang penuh lebar di bawah header */
+    #nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        z-index: 999;
+        flex-direction: column; /* Menu menyusun ke bawah */
+        padding: 20px 0;
+    }
+
+    /* Muncul ketika JavaScript memberikan class 'active' */
+    #nav-menu.active {
+        display: flex;
+    }
+
+    #nav-menu a {
+        margin: 0;
+        padding: 15px;
+        text-align: center;
+        width: 100%;
+        border-bottom: 1px solid #eee;
+    }
+
+    /* Peta halaman lokasi di HP disesuaikan tingginya agar proporsional */
+    .map-iframe-container {
+        height: 350px;
+    }
+
+    /* Banner utama halaman beranda tingginya disesuaikan */
+    .banner {
+        height: 250px;
+    }
+
+    /* Efek animasi merubah hamburger jadi tanda silang (X) saat menu aktif */
+    .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+}

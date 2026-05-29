@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Resmi Desa Banaran</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* TAMBAHAN CSS AGAR HAMBURGER TERLIHAT (Bisa dipindah ke style.css) */
+        .menu-toggle {
+            display: none; /* Sembunyi di desktop */
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+        }
+        .menu-toggle span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background-color: #333; /* Warna garis hamburger */
+            transition: 0.3s;
+        }
+        /* Saat layar HP (Media Query) */
+        @media screen and (max-width: 768px) {
+            .menu-toggle { display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="./Gambar/logo-desa.png" alt="logo-desa" class="logo-img">
+                <span class="logo-text">Desa Banaran</span>
+            </div>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="profil.html">Profil</a>
+                <a href="kegiatan.html">Kegiatan</a>
+                <a href="unduhan.html">Unduhan</a>
+                <a href="lokasi.html">Lokasi</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Selamat Datang di Website Resmi</h1>
+            <h2>Pemerintah Desa Banaran</h2>
+            <p>Pusat informasi, pelayanan publik, dan transparansi...</p>
+            <a href="profil.html" class="cta-button">Jelajahi Desa</a>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+            <h1>Kegiatan Desa</h1>
+            <p class="sub-title">Dokumentasi kegiatan dan program kerja...</p>
+            <hr>
+            <div class="kegiatan-grid">
+                <div class="kegiatan-card" onclick="openModal('kg1')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan1.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Pertemuan TP PKK</h3>
+                        <p>Pertemuan TP PKK adalah wadah komunikasi...</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+
+                <div class="kegiatan-card" onclick="openModal('kg2')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan2.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Rakor TP PKK Desa</h3>
+                        <p>Rakor adalah tingkatan pertemuan yang lebih formal...</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+
+                <div class="kegiatan-card" onclick="openModal('kg2')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan3.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Pagelaran Wayang Kulit</h3>
+                        <p>Pagelaran wayang kulit Desa Banaran merupakan...</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+
+                <div class="kegiatan-card" onclick="openModal('kg3')">
+                    <div class="kegiatan-img-wrapper">
+                        <img src="Gambar/kegiatan4.jpg" alt="Kegiatan Desa">
+                    </div>
+                    <div class="kegiatan-info">
+                        <h3>Posyandu Balita Serentak</h3>
+                        <p>Ini adalah kegiatan pemantauan kesehatan bayi...</p>
+                        <span class="btn-detail"></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).style.display = "flex";
+        }
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+        window.onclick = function(event) {
+            if (event.target.className === 'modal') {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active'); // Animasi X
+            navMenu.classList.toggle('active');   // Munculkan menu
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

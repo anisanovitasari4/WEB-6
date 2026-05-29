@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokasi Wilayah Desa Banaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="Gambar/logo-desa.png" alt="Logo Desa" class="logo-img">
+                <span class="logo-text">Desa <span class="highlight">Banaran</span></span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html">Beranda</a>
+                <a href="profil.html">Profil</a>
+                <a href="kegiatan.html">Kegiatan</a>
+                <a href="unduhan.html">Unduhan</a>
+                <a href="lokasi.html">Lokasi</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <h1>Wilayah Desa <span class="highlight">Banaran</span></h1>
+            <p class="sub-title">Peta cakupan administratif seluruh wilayah desa.</p>
+            <hr>
+
+            <div class="location-container">
+                <div class="location-info">
+                    <div class="info-item">
+                        <span class="icon">🏘️</span>
+                        <div>
+                            <h3>Wilayah Administrasi</h3>
+                            <p>Desa Banaran memiliki 12 Dusun. Peta di samping menunjukkan cakupan seluruh wilayah desa kami.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <div>
+                            <h3>Kantor Desa</h3>
+                            <p>Jl. Raya Solo - Yogyakarta No.44, Delanggu, Klaten.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-responsive">
+                    <iframe 
+                        src="https://www.google.com/maps?q=Desa+Banaran+Delanggu+Klaten&output=embed" 
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="script.js"></script>
+<script>
+function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("show");
+}
+</script>
+</body>
+</html>
